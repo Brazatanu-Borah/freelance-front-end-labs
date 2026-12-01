@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <!-- =====================================================================
+         STEP 1: Machine-Readable Document Metadata
+         ===================================================================== -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apex Web Studio | Front-End HTML5 &amp; CSS3 Engineering</title>
+  </head>
+
+  <body>
+    <!-- =====================================================================
+         STEP 2: Global Site Header & Primary Navigation Landmark
+         Exposes the implicit ARIA 'banner' and 'navigation' roles.
+         ===================================================================== -->
+    <header>
+      <p><strong>Apex Web Studio</strong></p>
+      <nav aria-label="Primary Navigation">
+        <a href="#services">Services</a> |
+        <a href="#process">Process</a> |
+        <a href="#faq">FAQ</a> |
+        <a href="#availability">Availability</a> |
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- =====================================================================
+         STEP 3: Main Document Content (Strictly ONE <main> per page)
+         ===================================================================== -->
+    <main>
+      <!-- Hero / Primary Value Proposition Section -->
+      <section id="hero">
+        <!-- Ensures search engines treat the primary value proposition — not just the company name <p><strong>Apex Web Studio</strong></p> — as the top-level topic of the page -->
+        <h1>Clean, Fast, Semantic Websites Built for Small Businesses</h1>
+        <p>
+          We engineer lightweight HTML5 and CSS3 landing pages that load in under one second, pass W3C validation, and rank cleanly on Google.
+        </p>
+        <p>
+          <a href="#contact">Request a Free Project Audit</a>
+        </p>
+      </section>
+
+      <!-- Thematic Section: Core Services (Each card is a self-contained <article>) -->
+      <section id="services">
+        <h2>Core Front-End Services</h2>
+        <p>
+          Focused, fixed-scope web engineering deliverables tailored for startups, agencies, and local businesses.
+        </p>
+
+        <article>
+          <h3>HTML5 &amp; CSS3 Bug Fixes</h3>
+          <p>
+            Fast 24-hour resolution for broken mobile layouts, overlapping text, stylesheet cascade conflicts, and cross-browser display bugs.
+          </p>
+        </article>
+
+        <article>
+          <h3>Responsive Landing Page Builds</h3>
+          <p>
+            Mobile-first marketing pages built from scratch with clean, human-readable source code and zero bloated page builders.
+          </p>
+        </article>
+
+        <article>
+          <h3>Figma-to-HTML Conversion</h3>
+          <p>
+            Pixel-accurate translation of your Figma design files into semantic, W3C-validated HTML5 and pure Flexbox CSS3.
+          </p>
+        </article>
+      </section>
+
+      <!-- Thematic Section: 3-Step Delivery Workflow -->
+      <section id="process">
+        <h2>Our 3-Step Delivery Process</h2>
+
+        <article>
+          <h3>1. Design &amp; Scope Audit</h3>
+          <p>
+            We inspect your layout requirements and lock in exact deliverables and milestones before writing a single line of code.
+          </p>
+        </article>
+
+        <article>
+          <h3>2. Semantic Build &amp; Browser Verification</h3>
+          <p>
+            Your page is coded with clean semantic landmarks and tested across Chrome, Safari, Firefox, and Edge viewports.
+          </p>
+        </article>
+
+        <article>
+          <h3>3. Organized Client Handoff</h3>
+          <p>
+            You receive clean, commented source files packaged for instant deployment to GitHub Pages, Netlify, or any cPanel host.
+          </p>
+        </article>
+      </section>
+
+      <!-- << STRETCH TASK >> Thematic Section : FAQ, each q&a is an independent article -->
+      <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <article>
+          <h3>How fast can you fix an existing HTML & CSS layout bug?</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto distinctio voluptates modi sit perferendis enim quo neque quia necessitatibus nulla!
+          </p>
+        </article>
+
+        <article>
+          <h3>Will my website work on iPhones and older browsers?</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto distinctio voluptates modi sit perferendis enim quo neque quia necessitatibus nulla!
+          </p>
+        </article>
+      </section>
+
+      <!-- Tangentially Related Callout (<aside> exposes 'complementary' landmark) -->
+      <aside id="availability">
+        <h2>Current Booking Availability</h2>
+        <p>
+          Now accepting new landing page and front-end bug-fix projects with guaranteed 24- to 72-hour turnaround windows.
+        </p>
+      </aside>
+    </main>
+
+    <!-- =====================================================================
+         STEP 4: Global Site Footer Landmark (Exposes 'contentinfo' landmark)
+         ===================================================================== -->
+    <footer id="contact">
+      <h2>Ready to Start Your Project?</h2>
+      <p>Direct Email: hello@apexwebstudio.example</p>
+      <p>&copy; 2027 Apex Web Studio. All rights reserved.</p>
+    </footer>
+  </body>
+
+</html>
